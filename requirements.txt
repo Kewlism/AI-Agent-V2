@@ -1,0 +1,10 @@
+flask
+flask-cors
+python-dotenv
+langchain-groq
+langchain-core
+langgraph
+langchain-community
+duckduckgo-search
+
+
